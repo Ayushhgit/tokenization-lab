@@ -1,6 +1,6 @@
-from tokenizers.bpe import CustomBPETokenizer
-from tokenizers.wordpiece import SimplifiedWordPieceTokenizer
-from tokenizers.gpt import GPTTokenizer
+from tokenizer_engine.bpe import CustomBPETokenizer
+from tokenizer_engine.wordpiece import SimplifiedWordPieceTokenizer
+from tokenizer_engine.gpt import GPTTokenizer
 
 def get_tokenizers():
     # 1. GPT Tokenizer

@@ -1,6 +1,6 @@
 import pandas as pd
 from typing import Dict, List, Any
-from tokenizers.base import BaseTokenizer
+from tokenizer_engine.base import BaseTokenizer
 from analysis.metrics import TokenizerMetrics
 from analysis.failure_detector import FailureDetector
 

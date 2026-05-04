@@ -1,7 +1,7 @@
 from sentence_transformers import SentenceTransformer, util
 import regex as re
 from typing import Dict, Any, List
-from tokenizers.base import BaseTokenizer
+from tokenizer_engine.base import BaseTokenizer
 
 class PromptOptimizer:
     def __init__(self, tokenizer: BaseTokenizer, similarity_threshold: float = 0.85):
